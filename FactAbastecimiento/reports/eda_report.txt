@@ -1,0 +1,151 @@
+=========================================
+EDA Report for FactAbastecimiento
+=========================================
+
+Dataset Shape: (8845, 43)
+
+Columns in dataset:
+ - CantidadComprada (float64)
+ - CostoUnitarioCompra (float64)
+ - TiempoEntregaDias (int64)
+ - Producto.NombreProducto (int64)
+ - Producto.Marca (int64)
+ - Producto.Subcategoria (int64)
+ - Proveedor.NombreProveedor (int64)
+ - Tiempo.TiempoKey (float64)
+ - Tiempo.Fecha (int64)
+ - Tiempo.Dia (float64)
+ - Tiempo.Semana (float64)
+ - Tiempo.Mes (float64)
+ - Tiempo.Trimestre (float64)
+ - Tiempo.Anio (float64)
+ - Producto.Categoria_Clothing (int64)
+ - Producto.Categoria_Components (int64)
+ - Producto.Categoria_Desconocido (int64)
+ - Producto.TipoProducto_Baja gama (int64)
+ - Producto.TipoProducto_Estandar (int64)
+ - Producto.TipoProducto_Media gama (int64)
+ - Producto.Temporada_Otoño (int64)
+ - Producto.Temporada_Primavera (int64)
+ - Producto.Temporada_Verano (int64)
+ - Proveedor.TipoProveedor_Estandar (int64)
+ - Proveedor.TipoProveedor_Nuevo (int64)
+ - Proveedor.TipoProveedor_Preferencial (int64)
+ - Proveedor.TipoProveedor_Riesgoso (int64)
+ - Proveedor.CategoriaProveedor_Materia Prima (int64)
+ - Proveedor.CategoriaProveedor_Servicios (int64)
+ - Tiempo.NombreMes_Agosto (int64)
+ - Tiempo.NombreMes_Desconocido (int64)
+ - Tiempo.NombreMes_Diciembre (int64)
+ - Tiempo.NombreMes_Enero (int64)
+ - Tiempo.NombreMes_Febrero (int64)
+ - Tiempo.NombreMes_Julio (int64)
+ - Tiempo.NombreMes_Junio (int64)
+ - Tiempo.NombreMes_Marzo (int64)
+ - Tiempo.NombreMes_Mayo (int64)
+ - Tiempo.NombreMes_Noviembre (int64)
+ - Tiempo.NombreMes_Octubre (int64)
+ - Tiempo.NombreMes_Septiembre (int64)
+ - Tiempo.EsFinDeSemana_False (int64)
+ - Tiempo.EsFinDeSemana_True (int64)
+
+Missing Values Summary:
+CantidadComprada                              0
+CostoUnitarioCompra                           0
+TiempoEntregaDias                             0
+Producto.NombreProducto                       0
+Producto.Marca                                0
+Producto.Subcategoria                         0
+Proveedor.NombreProveedor                     0
+Tiempo.TiempoKey                              0
+Tiempo.Fecha                                  0
+Tiempo.Dia                                    0
+Tiempo.Semana                                 0
+Tiempo.Mes                                    0
+Tiempo.Trimestre                              0
+Tiempo.Anio                                   0
+Producto.Categoria_Clothing                   0
+Producto.Categoria_Components                 0
+Producto.Categoria_Desconocido                0
+Producto.TipoProducto_Baja gama               0
+Producto.TipoProducto_Estandar                0
+Producto.TipoProducto_Media gama              0
+Producto.Temporada_Otoño                      0
+Producto.Temporada_Primavera                  0
+Producto.Temporada_Verano                     0
+Proveedor.TipoProveedor_Estandar              0
+Proveedor.TipoProveedor_Nuevo                 0
+Proveedor.TipoProveedor_Preferencial          0
+Proveedor.TipoProveedor_Riesgoso              0
+Proveedor.CategoriaProveedor_Materia Prima    0
+Proveedor.CategoriaProveedor_Servicios        0
+Tiempo.NombreMes_Agosto                       0
+Tiempo.NombreMes_Desconocido                  0
+Tiempo.NombreMes_Diciembre                    0
+Tiempo.NombreMes_Enero                        0
+Tiempo.NombreMes_Febrero                      0
+Tiempo.NombreMes_Julio                        0
+Tiempo.NombreMes_Junio                        0
+Tiempo.NombreMes_Marzo                        0
+Tiempo.NombreMes_Mayo                         0
+Tiempo.NombreMes_Noviembre                    0
+Tiempo.NombreMes_Octubre                      0
+Tiempo.NombreMes_Septiembre                   0
+Tiempo.EsFinDeSemana_False                    0
+Tiempo.EsFinDeSemana_True                     0
+
+Descriptive Statistics:
+       CantidadComprada  CostoUnitarioCompra  TiempoEntregaDias  Producto.NombreProducto  Producto.Marca  Producto.Subcategoria  Proveedor.NombreProveedor  Tiempo.TiempoKey  Tiempo.Fecha    Tiempo.Dia  Tiempo.Semana    Tiempo.Mes  Tiempo.Trimestre   Tiempo.Anio  Producto.Categoria_Clothing  Producto.Categoria_Components  Producto.Categoria_Desconocido  Producto.TipoProducto_Baja gama  Producto.TipoProducto_Estandar  Producto.TipoProducto_Media gama  Producto.Temporada_Otoño  Producto.Temporada_Primavera  Producto.Temporada_Verano  Proveedor.TipoProveedor_Estandar  Proveedor.TipoProveedor_Nuevo  Proveedor.TipoProveedor_Preferencial  Proveedor.TipoProveedor_Riesgoso  Proveedor.CategoriaProveedor_Materia Prima  Proveedor.CategoriaProveedor_Servicios  Tiempo.NombreMes_Agosto  Tiempo.NombreMes_Desconocido  Tiempo.NombreMes_Diciembre  Tiempo.NombreMes_Enero  Tiempo.NombreMes_Febrero  Tiempo.NombreMes_Julio  Tiempo.NombreMes_Junio  Tiempo.NombreMes_Marzo  Tiempo.NombreMes_Mayo  Tiempo.NombreMes_Noviembre  Tiempo.NombreMes_Octubre  Tiempo.NombreMes_Septiembre  Tiempo.EsFinDeSemana_False  Tiempo.EsFinDeSemana_True
+count      8.845000e+03         8.845000e+03        8845.000000              8845.000000     8845.000000            8845.000000                8845.000000      8.845000e+03   8845.000000  8.845000e+03    8845.000000  8.845000e+03      8.845000e+03  8.845000e+03                  8845.000000                    8845.000000                     8845.000000                      8845.000000                     8845.000000                       8845.000000               8845.000000                   8845.000000                8845.000000                       8845.000000                    8845.000000                           8845.000000                       8845.000000                                 8845.000000                             8845.000000              8845.000000                   8845.000000                 8845.000000             8845.000000               8845.000000             8845.000000             8845.000000             8845.000000            8845.000000                 8845.000000               8845.000000                  8845.000000                 8845.000000                8845.000000
+mean       3.213308e-17         1.413856e-16           9.103109               116.203505       10.701074              10.353194                  41.762012      4.195295e-14    157.599661  1.285323e-17       0.000000  2.570646e-17     -5.141293e-17  3.465231e-14                     0.004296                       0.134878                        0.779197                         0.131939                        0.716789                          0.103335                  0.231430                      0.270435                   0.239231                          0.087733                       0.016280                              0.775919                          0.013567                                    0.352289                                0.336687                 0.091351                      0.115885                    0.071453                0.081289                  0.079141                0.005540                0.107518                0.088072               0.100735                    0.059469                  0.032335                     0.065913                    0.810175                   0.073940
+std        1.000057e+00         1.000057e+00           1.280351                76.112185       10.750268               5.000708                  25.514706      1.000057e+00     80.797556  1.000057e+00       1.000057  1.000057e+00      1.000057e+00  1.000057e+00                     0.065408                       0.341613                        0.414811                         0.338444                        0.450583                          0.304413                  0.421771                      0.444210                   0.426638                          0.282922                       0.126559                              0.417000                          0.115691                                    0.477711                                0.472604                 0.288124                      0.320105                    0.257594                0.273294                  0.269974                0.074228                0.309789                0.283416               0.300994                    0.236513                  0.176897                     0.248144                    0.392185                   0.261688
+min       -8.840406e-01        -2.116427e+00           9.000000                 0.000000        0.000000               0.000000                   0.000000     -2.587274e+00      0.000000 -1.866710e+00      -1.668444 -1.511934e+00     -1.236900e+00 -2.441010e+00                     0.000000                       0.000000                        0.000000                         0.000000                        0.000000                          0.000000                  0.000000                      0.000000                   0.000000                          0.000000                       0.000000                              0.000000                          0.000000                                    0.000000                                0.000000                 0.000000                      0.000000                    0.000000                0.000000                  0.000000                0.000000                0.000000                0.000000               0.000000                    0.000000                  0.000000                     0.000000                    0.000000                   0.000000
+25%       -8.840406e-01        -5.711794e-01           9.000000                48.000000        6.000000               8.000000                  19.000000     -7.931190e-01     90.000000 -7.423621e-01      -0.731481 -5.738031e-01     -2.400544e-01 -8.427620e-01                     0.000000                       0.000000                        1.000000                         0.000000                        0.000000                          0.000000                  0.000000                      0.000000                   0.000000                          0.000000                       0.000000                              1.000000                          0.000000                                    0.000000                                0.000000                 0.000000                      0.000000                    0.000000                0.000000                  0.000000                0.000000                0.000000                0.000000               0.000000                    0.000000                  0.000000                     0.000000                    1.000000                   0.000000
+50%       -6.876182e-01         2.783698e-01           9.000000               107.000000        6.000000               8.000000                  42.000000      7.084354e-01    164.000000  7.203286e-03      -0.154888 -2.610928e-01     -2.400544e-01  7.554862e-01                     0.000000                       0.000000                        1.000000                         0.000000                        1.000000                          0.000000                  0.000000                      0.000000                   0.000000                          0.000000                       0.000000                              1.000000                          0.000000                                    0.000000                                0.000000                 0.000000                      0.000000                    0.000000                0.000000                  0.000000                0.000000                0.000000                0.000000               0.000000                    0.000000                  0.000000                     0.000000                    1.000000                   0.000000
+75%        1.000925e+00         6.559472e-01           9.000000               176.000000        6.000000               8.000000                  65.000000      7.557193e-01    231.000000  7.567687e-01       0.710001  6.770382e-01      7.567912e-01  7.554862e-01                     0.000000                       0.000000                        1.000000                         0.000000                        1.000000                          0.000000                  0.000000                      1.000000                   0.000000                          0.000000                       0.000000                              1.000000                          0.000000                                    1.000000                                1.000000                 0.000000                      0.000000                    0.000000                0.000000                  0.000000                0.000000                0.000000                0.000000               0.000000                    0.000000                  0.000000                     0.000000                    1.000000                   0.000000
+max        3.413129e+00         2.947769e+00          25.000000               264.000000       58.000000              24.000000                  85.000000      7.919649e-01    267.000000  1.756189e+00       2.007335  1.927879e+00      1.753637e+00  7.554862e-01                     1.000000                       1.000000                        1.000000                         1.000000                        1.000000                          1.000000                  1.000000                      1.000000                   1.000000                          1.000000                       1.000000                              1.000000                          1.000000                                    1.000000                                1.000000                 1.000000                      1.000000                    1.000000                1.000000                  1.000000                1.000000                1.000000                1.000000               1.000000                    1.000000                  1.000000                     1.000000                    1.000000                   1.000000
+
+Correlations with Target:
+TiempoEntregaDias                             1.000000
+Producto.Categoria_Clothing                   0.815615
+Producto.Marca                                0.157731
+CantidadComprada                              0.138576
+Tiempo.EsFinDeSemana_True                     0.112232
+Producto.Subcategoria                         0.061561
+Producto.TipoProducto_Estandar                0.050623
+Proveedor.TipoProveedor_Preferencial          0.043280
+Tiempo.TiempoKey                              0.040907
+Tiempo.Anio                                   0.040520
+Tiempo.NombreMes_Noviembre                    0.033518
+Tiempo.Fecha                                  0.029377
+Producto.NombreProducto                       0.027279
+Proveedor.NombreProveedor                     0.022571
+Tiempo.NombreMes_Marzo                        0.019842
+Tiempo.NombreMes_Enero                        0.017406
+Tiempo.NombreMes_Junio                        0.013097
+Proveedor.CategoriaProveedor_Servicios        0.008398
+Producto.Temporada_Verano                     0.004517
+Producto.Temporada_Otoño                      0.002709
+Producto.Temporada_Primavera                 -0.004500
+Tiempo.NombreMes_Julio                       -0.006011
+Tiempo.Dia                                   -0.007892
+Tiempo.NombreMes_Febrero                     -0.007908
+Proveedor.TipoProveedor_Riesgoso             -0.009445
+Proveedor.TipoProveedor_Nuevo                -0.010361
+Tiempo.NombreMes_Octubre                     -0.014722
+Tiempo.NombreMes_Mayo                        -0.017566
+Tiempo.NombreMes_Desconocido                 -0.020329
+Tiempo.NombreMes_Septiembre                  -0.021394
+Tiempo.Trimestre                             -0.022150
+Tiempo.NombreMes_Diciembre                   -0.022341
+Proveedor.TipoProveedor_Estandar             -0.024975
+Tiempo.NombreMes_Agosto                      -0.025536
+Tiempo.Mes                                   -0.025888
+Producto.TipoProducto_Media gama             -0.027340
+Tiempo.Semana                                -0.027546
+Producto.TipoProducto_Baja gama              -0.031398
+Producto.Categoria_Components                -0.031800
+Proveedor.CategoriaProveedor_Materia Prima   -0.038690
+Tiempo.EsFinDeSemana_False                   -0.058295
+CostoUnitarioCompra                          -0.065750
+Producto.Categoria_Desconocido               -0.151291

@@ -1,0 +1,250 @@
+=========================================
+EDA Report for FactVentas
+=========================================
+
+Dataset Shape: (50000, 76)
+
+Columns in dataset:
+ - CantidadVendida (float64)
+ - PrecioUnitario (float64)
+ - DescuentoAplicado (float64)
+ - MargenNeto (float64)
+ - Tiempo.Dia (float64)
+ - Tiempo.Semana (float64)
+ - Tiempo.Mes (float64)
+ - Tiempo.Trimestre (float64)
+ - Tiempo.Anio (float64)
+ - Tiempo.EsFinDeSemana (float64)
+ - Producto.NombreProducto (int64)
+ - Producto.Marca (int64)
+ - Producto.Subcategoria (int64)
+ - Cliente.GrupoEdad (int64)
+ - Cliente.NivelIngreso (int64)
+ - Cliente.NivelEducacion (int64)
+ - Campania.DescuentoPromedio (float64)
+ - MetodoEnvio.CostoBase (float64)
+ - MetodoEnvio.CostoPorUnidad (float64)
+ - Mes_Sin (float64)
+ - Mes_Cos (float64)
+ - Tiempo.NombreMes_Agosto (int64)
+ - Tiempo.NombreMes_Diciembre (int64)
+ - Tiempo.NombreMes_Enero (int64)
+ - Tiempo.NombreMes_Febrero (int64)
+ - Tiempo.NombreMes_Julio (int64)
+ - Tiempo.NombreMes_Junio (int64)
+ - Tiempo.NombreMes_Marzo (int64)
+ - Tiempo.NombreMes_Mayo (int64)
+ - Tiempo.NombreMes_Noviembre (int64)
+ - Tiempo.NombreMes_Octubre (int64)
+ - Tiempo.NombreMes_Septiembre (int64)
+ - Producto.Categoria_Bikes (int64)
+ - Producto.Categoria_Clothing (int64)
+ - Producto.Categoria_Components (int64)
+ - Producto.TipoProducto_Baja gama (int64)
+ - Producto.TipoProducto_Estandar (int64)
+ - Producto.TipoProducto_Media gama (int64)
+ - Producto.NivelTecnologia_Tecnologia Media (int64)
+ - Producto.Temporada_Otoño (int64)
+ - Producto.Temporada_Primavera (int64)
+ - Producto.Temporada_Verano (int64)
+ - Cliente.SegmentoCliente_Corporativo (int64)
+ - Cliente.SegmentoCliente_Pequeño Negocio (int64)
+ - Cliente.Generacion_Gen X (int64)
+ - Cliente.Generacion_Gen Z (int64)
+ - Cliente.Generacion_Millennial (int64)
+ - Cliente.EstadoCivil_Soltero (int64)
+ - Canal.TipoCanal_Retail (int64)
+ - Canal.Plataforma_Tienda Física (int64)
+ - Campania.NombreCampania_No Discount (int64)
+ - Campania.NombreCampania_Road-650 Overstock (int64)
+ - Campania.NombreCampania_Sport Helmet Discount-2002 (int64)
+ - Campania.NombreCampania_Sport Helmet Discount-2003 (int64)
+ - Campania.NombreCampania_Touring-1000 Promotion (int64)
+ - Campania.NombreCampania_Touring-3000 Promotion (int64)
+ - Campania.NombreCampania_Volume Discount 11 to 14 (int64)
+ - Campania.NombreCampania_Volume Discount 15 to 24 (int64)
+ - Campania.NombreCampania_Volume Discount 25 to 40 (int64)
+ - Campania.NombreCampania_Volume Discount 41 to 60 (int64)
+ - Campania.TipoCampania_Excess Inventory (int64)
+ - Campania.TipoCampania_New Product (int64)
+ - Campania.TipoCampania_No Discount (int64)
+ - Campania.TipoCampania_Seasonal Discount (int64)
+ - Campania.TipoCampania_Volume Discount (int64)
+ - Campania.FechaInicio_2011-05-31 (int64)
+ - Campania.FechaInicio_2012-04-13 (int64)
+ - Campania.FechaInicio_2012-05-30 (int64)
+ - Campania.FechaInicio_2013-05-30 (int64)
+ - Campania.FechaFin_2012-06-29 (int64)
+ - Campania.FechaFin_2012-07-30 (int64)
+ - Campania.FechaFin_2013-06-29 (int64)
+ - Campania.FechaFin_2013-08-29 (int64)
+ - Campania.FechaFin_2014-05-30 (int64)
+ - Campania.FechaFin_2014-11-30 (int64)
+ - MetodoEnvio.NombreMetodoEnvio_XRQ - TRUCK GROUND (int64)
+
+Missing Values Summary:
+CantidadVendida                                       0
+PrecioUnitario                                        0
+DescuentoAplicado                                     0
+MargenNeto                                            0
+Tiempo.Dia                                            0
+Tiempo.Semana                                         0
+Tiempo.Mes                                            0
+Tiempo.Trimestre                                      0
+Tiempo.Anio                                           0
+Tiempo.EsFinDeSemana                                  0
+Producto.NombreProducto                               0
+Producto.Marca                                        0
+Producto.Subcategoria                                 0
+Cliente.GrupoEdad                                     0
+Cliente.NivelIngreso                                  0
+Cliente.NivelEducacion                                0
+Campania.DescuentoPromedio                            0
+MetodoEnvio.CostoBase                                 0
+MetodoEnvio.CostoPorUnidad                            0
+Mes_Sin                                               0
+Mes_Cos                                               0
+Tiempo.NombreMes_Agosto                               0
+Tiempo.NombreMes_Diciembre                            0
+Tiempo.NombreMes_Enero                                0
+Tiempo.NombreMes_Febrero                              0
+Tiempo.NombreMes_Julio                                0
+Tiempo.NombreMes_Junio                                0
+Tiempo.NombreMes_Marzo                                0
+Tiempo.NombreMes_Mayo                                 0
+Tiempo.NombreMes_Noviembre                            0
+Tiempo.NombreMes_Octubre                              0
+Tiempo.NombreMes_Septiembre                           0
+Producto.Categoria_Bikes                              0
+Producto.Categoria_Clothing                           0
+Producto.Categoria_Components                         0
+Producto.TipoProducto_Baja gama                       0
+Producto.TipoProducto_Estandar                        0
+Producto.TipoProducto_Media gama                      0
+Producto.NivelTecnologia_Tecnologia Media             0
+Producto.Temporada_Otoño                              0
+Producto.Temporada_Primavera                          0
+Producto.Temporada_Verano                             0
+Cliente.SegmentoCliente_Corporativo                   0
+Cliente.SegmentoCliente_Pequeño Negocio               0
+Cliente.Generacion_Gen X                              0
+Cliente.Generacion_Gen Z                              0
+Cliente.Generacion_Millennial                         0
+Cliente.EstadoCivil_Soltero                           0
+Canal.TipoCanal_Retail                                0
+Canal.Plataforma_Tienda Física                        0
+Campania.NombreCampania_No Discount                   0
+Campania.NombreCampania_Road-650 Overstock            0
+Campania.NombreCampania_Sport Helmet Discount-2002    0
+Campania.NombreCampania_Sport Helmet Discount-2003    0
+Campania.NombreCampania_Touring-1000 Promotion        0
+Campania.NombreCampania_Touring-3000 Promotion        0
+Campania.NombreCampania_Volume Discount 11 to 14      0
+Campania.NombreCampania_Volume Discount 15 to 24      0
+Campania.NombreCampania_Volume Discount 25 to 40      0
+Campania.NombreCampania_Volume Discount 41 to 60      0
+Campania.TipoCampania_Excess Inventory                0
+Campania.TipoCampania_New Product                     0
+Campania.TipoCampania_No Discount                     0
+Campania.TipoCampania_Seasonal Discount               0
+Campania.TipoCampania_Volume Discount                 0
+Campania.FechaInicio_2011-05-31                       0
+Campania.FechaInicio_2012-04-13                       0
+Campania.FechaInicio_2012-05-30                       0
+Campania.FechaInicio_2013-05-30                       0
+Campania.FechaFin_2012-06-29                          0
+Campania.FechaFin_2012-07-30                          0
+Campania.FechaFin_2013-06-29                          0
+Campania.FechaFin_2013-08-29                          0
+Campania.FechaFin_2014-05-30                          0
+Campania.FechaFin_2014-11-30                          0
+MetodoEnvio.NombreMetodoEnvio_XRQ - TRUCK GROUND      0
+
+Descriptive Statistics:
+       CantidadVendida  PrecioUnitario  DescuentoAplicado    MargenNeto    Tiempo.Dia  Tiempo.Semana    Tiempo.Mes  Tiempo.Trimestre   Tiempo.Anio  Tiempo.EsFinDeSemana  Producto.NombreProducto  Producto.Marca  Producto.Subcategoria  Cliente.GrupoEdad  Cliente.NivelIngreso  Cliente.NivelEducacion  Campania.DescuentoPromedio  MetodoEnvio.CostoBase  MetodoEnvio.CostoPorUnidad       Mes_Sin       Mes_Cos  Tiempo.NombreMes_Agosto  Tiempo.NombreMes_Diciembre  Tiempo.NombreMes_Enero  Tiempo.NombreMes_Febrero  Tiempo.NombreMes_Julio  Tiempo.NombreMes_Junio  Tiempo.NombreMes_Marzo  Tiempo.NombreMes_Mayo  Tiempo.NombreMes_Noviembre  Tiempo.NombreMes_Octubre  Tiempo.NombreMes_Septiembre  Producto.Categoria_Bikes  Producto.Categoria_Clothing  Producto.Categoria_Components  Producto.TipoProducto_Baja gama  Producto.TipoProducto_Estandar  Producto.TipoProducto_Media gama  Producto.NivelTecnologia_Tecnologia Media  Producto.Temporada_Otoño  Producto.Temporada_Primavera  Producto.Temporada_Verano  Cliente.SegmentoCliente_Corporativo  Cliente.SegmentoCliente_Pequeño Negocio  Cliente.Generacion_Gen X  Cliente.Generacion_Gen Z  Cliente.Generacion_Millennial  Cliente.EstadoCivil_Soltero  Canal.TipoCanal_Retail  Canal.Plataforma_Tienda Física  Campania.NombreCampania_No Discount  Campania.NombreCampania_Road-650 Overstock  Campania.NombreCampania_Sport Helmet Discount-2002  Campania.NombreCampania_Sport Helmet Discount-2003  Campania.NombreCampania_Touring-1000 Promotion  Campania.NombreCampania_Touring-3000 Promotion  Campania.NombreCampania_Volume Discount 11 to 14  Campania.NombreCampania_Volume Discount 15 to 24  Campania.NombreCampania_Volume Discount 25 to 40  Campania.NombreCampania_Volume Discount 41 to 60  Campania.TipoCampania_Excess Inventory  Campania.TipoCampania_New Product  Campania.TipoCampania_No Discount  Campania.TipoCampania_Seasonal Discount  Campania.TipoCampania_Volume Discount  Campania.FechaInicio_2011-05-31  Campania.FechaInicio_2012-04-13  Campania.FechaInicio_2012-05-30  Campania.FechaInicio_2013-05-30  Campania.FechaFin_2012-06-29  Campania.FechaFin_2012-07-30  Campania.FechaFin_2013-06-29  Campania.FechaFin_2013-08-29  Campania.FechaFin_2014-05-30  Campania.FechaFin_2014-11-30  MetodoEnvio.NombreMetodoEnvio_XRQ - TRUCK GROUND
+count     5.000000e+04    5.000000e+04       5.000000e+04  50000.000000  5.000000e+04   5.000000e+04  5.000000e+04      5.000000e+04  5.000000e+04          5.000000e+04             50000.000000    50000.000000           50000.000000       50000.000000          50000.000000            50000.000000                5.000000e+04           5.000000e+04                5.000000e+04  5.000000e+04  5.000000e+04             50000.000000                50000.000000            50000.000000               50000.00000            50000.000000            50000.000000            50000.000000           50000.000000                50000.000000              50000.000000                 50000.000000              50000.000000                 50000.000000                   50000.000000                     50000.000000                    50000.000000                      50000.000000                               50000.000000              50000.000000                  50000.000000               50000.000000                         50000.000000                             50000.000000              50000.000000              50000.000000                   50000.000000                 50000.000000            50000.000000                    50000.000000                         50000.000000                                50000.000000                                        50000.000000                                        50000.000000                                    50000.000000                                    50000.000000                                      50000.000000                                      50000.000000                                      50000.000000                                      50000.000000                            50000.000000                       50000.000000                       50000.000000                             50000.000000                           50000.000000                     50000.000000                     50000.000000                     50000.000000                     50000.000000                  50000.000000                  50000.000000                  50000.000000                  50000.000000                  50000.000000                  50000.000000                                      50000.000000
+mean      3.183231e-17    9.094947e-17       5.456968e-17     51.850062 -9.094947e-18  -9.094947e-17 -1.637090e-16     -2.546585e-16  1.651642e-13         -6.366463e-17               146.766900       69.057200              21.441540           1.709540              0.504600                0.256100                7.275958e-17           6.639311e-16               -2.637535e-16  1.818989e-17  1.273293e-16                 0.057200                    0.049500                0.064420                   0.04752                0.207340                0.171320                0.078880               0.097460                    0.030620                  0.080440                     0.054420                  0.451780                     0.177940                       0.240280                         0.243840                        0.302920                          0.151760                                   0.473440                  0.254100                      0.258200                   0.231440                             0.328020                                 0.339320                  0.253620                  0.236880                       0.260780                     0.509500                0.786840                        0.786840                             0.942900                                    0.001220                                            0.001960                                            0.001680                                        0.004560                                        0.010060                                          0.025920                                          0.007800                                          0.001140                                          0.000020                                0.001220                           0.014620                           0.942900                                 0.003640                               0.034880                         0.034880                         0.002740                         0.003180                         0.016300                      0.001960                      0.001220                      0.001680                      0.014620                      0.034880                      0.942900                                          0.213160
+std       1.000010e+00    1.000010e+00       1.000010e+00    545.869971  1.000010e+00   1.000010e+00  1.000010e+00      1.000010e+00  1.000010e+00          1.000010e+00                74.419599       29.889881               6.938569           1.767539              1.120127                1.310262                1.000010e+00           1.000010e+00                1.000010e+00  1.000010e+00  1.000010e+00                 0.232227                    0.216912                0.245502                   0.21275                0.405405                0.376792                0.269554               0.296586                    0.172288                  0.271976                     0.226847                  0.497674                     0.382466                       0.427258                         0.429402                        0.459526                          0.358792                                   0.499299                  0.435358                      0.437649                   0.421757                             0.469497                                 0.473483                  0.435087                  0.425172                       0.439065                     0.499915                0.409544                        0.409544                             0.232036                                    0.034908                                            0.044229                                            0.040954                                        0.067374                                        0.099795                                          0.158898                                          0.087973                                          0.033745                                          0.004472                                0.034908                           0.120027                           0.232036                                 0.060223                               0.183478                         0.183478                         0.052274                         0.056302                         0.126628                      0.044229                      0.034908                      0.040954                      0.120027                      0.183478                      0.232036                                          0.409544
+min      -7.492125e-01   -7.491051e-01      -1.803586e-01 -15140.020000 -2.435827e+00  -2.099784e+00 -1.858444e+00     -1.486764e+00 -1.988959e+00         -7.220312e-01                 0.000000        0.000000               0.000000          -1.000000             -1.000000               -1.000000               -1.907185e-01          -1.921279e+00               -1.921279e+00 -1.489623e+00 -9.989492e-01                 0.000000                    0.000000                0.000000                   0.00000                0.000000                0.000000                0.000000               0.000000                    0.000000                  0.000000                     0.000000                  0.000000                     0.000000                       0.000000                         0.000000                        0.000000                          0.000000                                   0.000000                  0.000000                      0.000000                   0.000000                             0.000000                                 0.000000                  0.000000                  0.000000                       0.000000                     0.000000                0.000000                        0.000000                             0.000000                                    0.000000                                            0.000000                                            0.000000                                        0.000000                                        0.000000                                          0.000000                                          0.000000                                          0.000000                                          0.000000                                0.000000                           0.000000                           0.000000                                 0.000000                               0.000000                         0.000000                         0.000000                         0.000000                         0.000000                      0.000000                      0.000000                      0.000000                      0.000000                      0.000000                      0.000000                                          0.000000
+25%      -7.492125e-01   -7.134081e-01      -1.803586e-01    -57.010000  1.152495e-01  -7.334207e-01 -8.042708e-01     -4.608861e-01 -5.019758e-01         -7.220312e-01                88.000000       47.000000              18.000000           1.000000             -1.000000               -1.000000               -1.907185e-01           5.204867e-01                5.204867e-01 -7.146637e-01 -8.081567e-01                 0.000000                    0.000000                0.000000                   0.00000                0.000000                0.000000                0.000000               0.000000                    0.000000                  0.000000                     0.000000                  0.000000                     0.000000                       0.000000                         0.000000                        0.000000                          0.000000                                   0.000000                  0.000000                      0.000000                   0.000000                             0.000000                                 0.000000                  0.000000                  0.000000                       0.000000                     0.000000                1.000000                        1.000000                             1.000000                                    0.000000                                            0.000000                                            0.000000                                        0.000000                                        0.000000                                          0.000000                                          0.000000                                          0.000000                                          0.000000                                0.000000                           0.000000                           1.000000                                 0.000000                               0.000000                         0.000000                         0.000000                         0.000000                         0.000000                      0.000000                      0.000000                      0.000000                      0.000000                      0.000000                      1.000000                                          0.000000
+50%      -3.622865e-01   -3.800924e-01      -1.803586e-01      0.590000  5.234218e-01  -1.005161e-02 -1.014888e-01     -4.608861e-01 -5.019758e-01         -7.220312e-01               156.000000       79.000000              24.000000           2.000000              1.000000               -1.000000               -1.907185e-01           5.204867e-01                5.204867e-01  6.029585e-02 -2.869017e-01                 0.000000                    0.000000                0.000000                   0.00000                0.000000                0.000000                0.000000               0.000000                    0.000000                  0.000000                     0.000000                  0.000000                     0.000000                       0.000000                         0.000000                        0.000000                          0.000000                                   0.000000                  0.000000                      0.000000                   0.000000                             0.000000                                 0.000000                  0.000000                  0.000000                       0.000000                     1.000000                1.000000                        1.000000                             1.000000                                    0.000000                                            0.000000                                            0.000000                                        0.000000                                        0.000000                                          0.000000                                          0.000000                                          0.000000                                          0.000000                                0.000000                           0.000000                           1.000000                                 0.000000                               0.000000                         0.000000                         0.000000                         0.000000                         0.000000                      0.000000                      0.000000                      0.000000                      0.000000                      0.000000                      1.000000                                          0.000000
+75%       4.115654e-01    2.353314e-01      -1.803586e-01     55.290000  5.234218e-01   6.329431e-01  6.012933e-01      5.649922e-01  9.850073e-01          1.384982e+00               212.000000       94.000000              24.000000           3.000000              1.000000                2.000000               -1.907185e-01           5.204867e-01                5.204867e-01  8.352554e-01  1.137193e+00                 0.000000                    0.000000                0.000000                   0.00000                0.000000                0.000000                0.000000               0.000000                    0.000000                  0.000000                     0.000000                  1.000000                     0.000000                       0.000000                         0.000000                        1.000000                          0.000000                                   1.000000                  1.000000                      1.000000                   0.000000                             1.000000                                 1.000000                  1.000000                  0.000000                       1.000000                     1.000000                1.000000                        1.000000                             1.000000                                    0.000000                                            0.000000                                            0.000000                                        0.000000                                        0.000000                                          0.000000                                          0.000000                                          0.000000                                          0.000000                                0.000000                           0.000000                           1.000000                                 0.000000                               0.000000                         0.000000                         0.000000                         0.000000                         0.000000                      0.000000                      0.000000                      0.000000                      0.000000                      0.000000                      1.000000                                          0.000000
+max       4.280825e+00    3.366710e+00       6.607184e+00   1482.890000  6.254649e-01   2.079681e+00  2.006857e+00      1.590870e+00  9.850073e-01          1.384982e+00               265.000000      106.000000              34.000000           4.000000              2.000000                2.000000                6.524089e+00           5.204867e-01                5.204867e-01  1.610215e+00  1.849241e+00                 1.000000                    1.000000                1.000000                   1.00000                1.000000                1.000000                1.000000               1.000000                    1.000000                  1.000000                     1.000000                  1.000000                     1.000000                       1.000000                         1.000000                        1.000000                          1.000000                                   1.000000                  1.000000                      1.000000                   1.000000                             1.000000                                 1.000000                  1.000000                  1.000000                       1.000000                     1.000000                1.000000                        1.000000                             1.000000                                    1.000000                                            1.000000                                            1.000000                                        1.000000                                        1.000000                                          1.000000                                          1.000000                                          1.000000                                          1.000000                                1.000000                           1.000000                           1.000000                                 1.000000                               1.000000                         1.000000                         1.000000                         1.000000                         1.000000                      1.000000                      1.000000                      1.000000                      1.000000                      1.000000                      1.000000                                          1.000000
+
+Correlations with Target:
+MargenNeto                                            1.000000
+PrecioUnitario                                        0.481857
+MetodoEnvio.NombreMetodoEnvio_XRQ - TRUCK GROUND      0.443285
+Campania.FechaFin_2014-11-30                          0.238520
+Campania.TipoCampania_No Discount                     0.238520
+Campania.NombreCampania_No Discount                   0.238520
+Producto.Categoria_Bikes                              0.092693
+Producto.NivelTecnologia_Tecnologia Media             0.087366
+Mes_Cos                                               0.080522
+Tiempo.NombreMes_Noviembre                            0.073001
+Campania.NombreCampania_Volume Discount 11 to 14      0.043429
+Tiempo.NombreMes_Febrero                              0.030738
+Tiempo.NombreMes_Enero                                0.030625
+Tiempo.Mes                                            0.022464
+Tiempo.NombreMes_Diciembre                            0.020641
+Cliente.GrupoEdad                                     0.018947
+Producto.Temporada_Primavera                          0.018335
+Producto.Marca                                        0.017046
+Tiempo.Trimestre                                      0.015911
+Tiempo.NombreMes_Marzo                                0.015397
+Tiempo.NombreMes_Agosto                               0.015151
+Cliente.Generacion_Gen Z                              0.014735
+Producto.Temporada_Verano                             0.014061
+Campania.FechaInicio_2011-05-31                       0.013844
+Campania.FechaFin_2014-05-30                          0.013844
+Campania.TipoCampania_Volume Discount                 0.013844
+Cliente.SegmentoCliente_Pequeño Negocio               0.008407
+Tiempo.NombreMes_Octubre                              0.008230
+Cliente.SegmentoCliente_Corporativo                   0.007212
+Tiempo.NombreMes_Septiembre                           0.006976
+Cliente.NivelEducacion                                0.004578
+Cliente.NivelIngreso                                  0.001656
+Campania.NombreCampania_Volume Discount 41 to 60     -0.001446
+Tiempo.Semana                                        -0.004314
+Cliente.EstadoCivil_Soltero                          -0.004392
+Campania.FechaFin_2012-06-29                         -0.004709
+Campania.NombreCampania_Sport Helmet Discount-2002   -0.004709
+Cliente.Generacion_Millennial                        -0.004959
+Campania.FechaFin_2013-06-29                         -0.005297
+Campania.NombreCampania_Sport Helmet Discount-2003   -0.005297
+Campania.TipoCampania_Seasonal Discount              -0.007061
+Tiempo.EsFinDeSemana                                 -0.008847
+Cliente.Generacion_Gen X                             -0.009352
+Campania.NombreCampania_Volume Discount 25 to 40     -0.012777
+Producto.NombreProducto                              -0.016278
+Mes_Sin                                              -0.018348
+Tiempo.NombreMes_Mayo                                -0.019438
+Tiempo.NombreMes_Julio                               -0.024589
+Tiempo.NombreMes_Junio                               -0.026394
+Producto.Subcategoria                                -0.032698
+Campania.NombreCampania_Volume Discount 15 to 24     -0.044594
+Producto.Categoria_Clothing                          -0.044720
+Producto.Categoria_Components                        -0.045144
+Producto.Temporada_Otoño                             -0.045648
+Producto.TipoProducto_Media gama                     -0.055986
+Producto.TipoProducto_Estandar                       -0.057197
+Campania.FechaInicio_2012-05-30                      -0.070166
+Campania.NombreCampania_Road-650 Overstock           -0.107204
+Campania.TipoCampania_Excess Inventory               -0.107204
+Campania.FechaFin_2012-07-30                         -0.107204
+Campania.NombreCampania_Touring-3000 Promotion       -0.110260
+Tiempo.Anio                                          -0.113035
+Producto.TipoProducto_Baja gama                      -0.118785
+Campania.FechaInicio_2013-05-30                      -0.244646
+CantidadVendida                                      -0.249142
+Tiempo.Dia                                           -0.251600
+Campania.TipoCampania_New Product                    -0.256293
+Campania.FechaFin_2013-08-29                         -0.256293
+Campania.NombreCampania_Touring-1000 Promotion       -0.293269
+Campania.DescuentoPromedio                           -0.392794
+DescuentoAplicado                                    -0.410837
+Campania.FechaInicio_2012-04-13                      -0.439143
+MetodoEnvio.CostoPorUnidad                           -0.443285
+MetodoEnvio.CostoBase                                -0.443285
+Canal.Plataforma_Tienda Física                       -0.443285
+Canal.TipoCanal_Retail                               -0.443285

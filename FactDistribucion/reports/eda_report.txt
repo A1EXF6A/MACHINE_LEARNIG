@@ -1,0 +1,124 @@
+=========================================
+EDA Report for FactDistribucion
+=========================================
+
+Dataset Shape: (50000, 34)
+
+Columns in dataset:
+ - PedidosDespachados (float64)
+ - TiempoEntregaPromedio (float64)
+ - Tiempo.Dia (float64)
+ - Tiempo.Semana (float64)
+ - Tiempo.Mes (float64)
+ - Tiempo.Trimestre (float64)
+ - Tiempo.Anio (float64)
+ - Tiempo.EsFinDeSemana (float64)
+ - Ubicacion.Region (int64)
+ - Ubicacion.EstadoProvincia (int64)
+ - Ubicacion.Ciudad (int64)
+ - MetodoEnvio.CostoBase (float64)
+ - MetodoEnvio.CostoPorUnidad (float64)
+ - Mes_Sin (float64)
+ - Mes_Cos (float64)
+ - Tiempo.NombreMes_Julio (int64)
+ - Tiempo.NombreMes_Junio (int64)
+ - Tiempo.NombreMes_Mayo (int64)
+ - Tiempo.NombreMes_Septiembre (int64)
+ - Ubicacion.Pais_Canada (int64)
+ - Ubicacion.Pais_France (int64)
+ - Ubicacion.Pais_Germany (int64)
+ - Ubicacion.Pais_United Kingdom (int64)
+ - Ubicacion.Pais_United States (int64)
+ - Ubicacion.ZonaComercial_Canada (int64)
+ - Ubicacion.ZonaComercial_Central (int64)
+ - Ubicacion.ZonaComercial_France (int64)
+ - Ubicacion.ZonaComercial_Germany (int64)
+ - Ubicacion.ZonaComercial_Northeast (int64)
+ - Ubicacion.ZonaComercial_Northwest (int64)
+ - Ubicacion.ZonaComercial_Southeast (int64)
+ - Ubicacion.ZonaComercial_Southwest (int64)
+ - Ubicacion.ZonaComercial_United Kingdom (int64)
+ - MetodoEnvio.NombreMetodoEnvio_XRQ - TRUCK GROUND (int64)
+
+Missing Values Summary:
+PedidosDespachados                                  0
+TiempoEntregaPromedio                               0
+Tiempo.Dia                                          0
+Tiempo.Semana                                       0
+Tiempo.Mes                                          0
+Tiempo.Trimestre                                    0
+Tiempo.Anio                                         0
+Tiempo.EsFinDeSemana                                0
+Ubicacion.Region                                    0
+Ubicacion.EstadoProvincia                           0
+Ubicacion.Ciudad                                    0
+MetodoEnvio.CostoBase                               0
+MetodoEnvio.CostoPorUnidad                          0
+Mes_Sin                                             0
+Mes_Cos                                             0
+Tiempo.NombreMes_Julio                              0
+Tiempo.NombreMes_Junio                              0
+Tiempo.NombreMes_Mayo                               0
+Tiempo.NombreMes_Septiembre                         0
+Ubicacion.Pais_Canada                               0
+Ubicacion.Pais_France                               0
+Ubicacion.Pais_Germany                              0
+Ubicacion.Pais_United Kingdom                       0
+Ubicacion.Pais_United States                        0
+Ubicacion.ZonaComercial_Canada                      0
+Ubicacion.ZonaComercial_Central                     0
+Ubicacion.ZonaComercial_France                      0
+Ubicacion.ZonaComercial_Germany                     0
+Ubicacion.ZonaComercial_Northeast                   0
+Ubicacion.ZonaComercial_Northwest                   0
+Ubicacion.ZonaComercial_Southeast                   0
+Ubicacion.ZonaComercial_Southwest                   0
+Ubicacion.ZonaComercial_United Kingdom              0
+MetodoEnvio.NombreMetodoEnvio_XRQ - TRUCK GROUND    0
+
+Descriptive Statistics:
+       PedidosDespachados  TiempoEntregaPromedio    Tiempo.Dia  Tiempo.Semana    Tiempo.Mes  Tiempo.Trimestre  Tiempo.Anio  Tiempo.EsFinDeSemana  Ubicacion.Region  Ubicacion.EstadoProvincia  Ubicacion.Ciudad  MetodoEnvio.CostoBase  MetodoEnvio.CostoPorUnidad       Mes_Sin       Mes_Cos  Tiempo.NombreMes_Julio  Tiempo.NombreMes_Junio  Tiempo.NombreMes_Mayo  Tiempo.NombreMes_Septiembre  Ubicacion.Pais_Canada  Ubicacion.Pais_France  Ubicacion.Pais_Germany  Ubicacion.Pais_United Kingdom  Ubicacion.Pais_United States  Ubicacion.ZonaComercial_Canada  Ubicacion.ZonaComercial_Central  Ubicacion.ZonaComercial_France  Ubicacion.ZonaComercial_Germany  Ubicacion.ZonaComercial_Northeast  Ubicacion.ZonaComercial_Northwest  Ubicacion.ZonaComercial_Southeast  Ubicacion.ZonaComercial_Southwest  Ubicacion.ZonaComercial_United Kingdom  MetodoEnvio.NombreMetodoEnvio_XRQ - TRUCK GROUND
+count        5.000000e+04                50000.0  5.000000e+04   5.000000e+04  5.000000e+04      50000.000000      50000.0          5.000000e+04      50000.000000               50000.000000      50000.000000           5.000000e+04                5.000000e+04  5.000000e+04  5.000000e+04            50000.000000            50000.000000           50000.000000                  50000.00000           50000.000000           50000.000000            50000.000000                   50000.000000                  50000.000000                    50000.000000                     50000.000000                    50000.000000                     50000.000000                       50000.000000                       50000.000000                       50000.000000                       50000.000000                            50000.000000                                      50000.000000
+mean         5.229595e-17                    7.0 -1.455192e-16   2.910383e-16 -2.182787e-16          0.000000          0.0          1.364242e-16         25.858640                  25.858640        136.547700           4.638423e-16                8.776624e-16  2.910383e-16  6.548362e-16                0.319000                0.290800               0.021960                      0.00690               0.053340               0.059940                0.027000                       0.126340                      0.386200                        0.053340                         0.000740                        0.059940                         0.027000                           0.000660                           0.155720                           0.001520                           0.227560                                0.126340                                          0.953660
+std          1.000010e+00                    0.0  1.000010e+00   1.000010e+00  1.000010e+00          1.000010          0.0          1.000010e+00         18.863606                  18.863606         92.664209           1.000010e+00                1.000010e+00  1.000010e+00  1.000010e+00                0.466094                0.454136               0.146554                      0.08278               0.224713               0.237378                0.162085                       0.332235                      0.486882                        0.224713                         0.027193                        0.237378                         0.162085                           0.025682                           0.362593                           0.038958                           0.419261                                0.332235                                          0.210222
+min         -1.692880e-01                    7.0 -1.610723e+00  -1.725155e+00 -2.354778e+00         -1.482343          0.0         -6.048011e-01          0.000000                   0.000000          0.000000          -2.204353e-01               -2.204353e-01 -1.402027e+00 -1.054260e+00                0.000000                0.000000               0.000000                      0.00000               0.000000               0.000000                0.000000                       0.000000                      0.000000                        0.000000                         0.000000                        0.000000                         0.000000                           0.000000                           0.000000                           0.000000                           0.000000                                0.000000                                          0.000000
+25%         -1.692880e-01                    7.0 -9.686213e-01  -9.497116e-01 -1.196797e+00         -1.482343          0.0         -6.048011e-01          5.000000                   5.000000         48.000000          -2.204353e-01               -2.204353e-01 -1.048719e+00 -1.054260e+00                0.000000                0.000000               0.000000                      0.00000               0.000000               0.000000                0.000000                       0.000000                      0.000000                        0.000000                         0.000000                        0.000000                         0.000000                           0.000000                           0.000000                           0.000000                           0.000000                                0.000000                                          1.000000
+50%         -1.692880e-01                    7.0  1.015484e-01   8.421317e-02 -3.881553e-02          0.674608          0.0         -6.048011e-01         29.000000                  29.000000        136.000000          -2.204353e-01               -2.204353e-01 -8.346591e-02 -4.487122e-01                0.000000                0.000000               0.000000                      0.00000               0.000000               0.000000                0.000000                       0.000000                      0.000000                        0.000000                         0.000000                        0.000000                         0.000000                           0.000000                           0.000000                           0.000000                           0.000000                                0.000000                                          1.000000
+75%         -1.692880e-01                    7.0  8.506672e-01   8.596567e-01  1.119166e+00          0.674608          0.0          1.653436e+00         40.000000                  40.000000        216.000000          -2.204353e-01               -2.204353e-01  1.235095e+00  1.205676e+00                1.000000                1.000000               0.000000                      0.00000               0.000000               0.000000                0.000000                       0.000000                      1.000000                        0.000000                         0.000000                        0.000000                         0.000000                           0.000000                           0.000000                           0.000000                           0.000000                                0.000000                                          1.000000
+max          5.907094e+00                    7.0  1.599786e+00   1.635100e+00  1.119166e+00          0.674608          0.0          1.653436e+00         57.000000                  57.000000        303.000000           4.536478e+00                4.536478e+00  2.553656e+00  3.465613e+00                1.000000                1.000000               1.000000                      1.00000               1.000000               1.000000                1.000000                       1.000000                      1.000000                        1.000000                         1.000000                        1.000000                         1.000000                           1.000000                           1.000000                           1.000000                           1.000000                                1.000000                                          1.000000
+
+Correlations with Target:
+PedidosDespachados                                 NaN
+TiempoEntregaPromedio                              NaN
+Tiempo.Dia                                         NaN
+Tiempo.Semana                                      NaN
+Tiempo.Mes                                         NaN
+Tiempo.Trimestre                                   NaN
+Tiempo.Anio                                        NaN
+Tiempo.EsFinDeSemana                               NaN
+Ubicacion.Region                                   NaN
+Ubicacion.EstadoProvincia                          NaN
+Ubicacion.Ciudad                                   NaN
+MetodoEnvio.CostoBase                              NaN
+MetodoEnvio.CostoPorUnidad                         NaN
+Mes_Sin                                            NaN
+Mes_Cos                                            NaN
+Tiempo.NombreMes_Julio                             NaN
+Tiempo.NombreMes_Junio                             NaN
+Tiempo.NombreMes_Mayo                              NaN
+Tiempo.NombreMes_Septiembre                        NaN
+Ubicacion.Pais_Canada                              NaN
+Ubicacion.Pais_France                              NaN
+Ubicacion.Pais_Germany                             NaN
+Ubicacion.Pais_United Kingdom                      NaN
+Ubicacion.Pais_United States                       NaN
+Ubicacion.ZonaComercial_Canada                     NaN
+Ubicacion.ZonaComercial_Central                    NaN
+Ubicacion.ZonaComercial_France                     NaN
+Ubicacion.ZonaComercial_Germany                    NaN
+Ubicacion.ZonaComercial_Northeast                  NaN
+Ubicacion.ZonaComercial_Northwest                  NaN
+Ubicacion.ZonaComercial_Southeast                  NaN
+Ubicacion.ZonaComercial_Southwest                  NaN
+Ubicacion.ZonaComercial_United Kingdom             NaN
+MetodoEnvio.NombreMetodoEnvio_XRQ - TRUCK GROUND   NaN

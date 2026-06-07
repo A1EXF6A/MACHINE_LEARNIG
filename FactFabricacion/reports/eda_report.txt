@@ -1,0 +1,106 @@
+=========================================
+EDA Report for FactFabricacion
+=========================================
+
+Dataset Shape: (50000, 28)
+
+Columns in dataset:
+ - UnidadesFabricadas (float64)
+ - CostoFabricacion (float64)
+ - TiempoProduccionHoras (int64)
+ - NumeroComponentes (float64)
+ - Producto.NombreProducto (int64)
+ - Producto.Marca (int64)
+ - Producto.Categoria_Components (int64)
+ - Producto.Categoria_Desconocido (int64)
+ - Producto.Subcategoria_Cranksets (int64)
+ - Producto.Subcategoria_Derailleurs (int64)
+ - Producto.Subcategoria_Desconocido (int64)
+ - Producto.Subcategoria_Forks (int64)
+ - Producto.Subcategoria_Handlebars (int64)
+ - Producto.Subcategoria_Headsets (int64)
+ - Producto.Subcategoria_Mountain Bikes (int64)
+ - Producto.Subcategoria_Mountain Frames (int64)
+ - Producto.Subcategoria_Road Bikes (int64)
+ - Producto.Subcategoria_Road Frames (int64)
+ - Producto.Subcategoria_Touring Bikes (int64)
+ - Producto.Subcategoria_Touring Frames (int64)
+ - Producto.Subcategoria_Wheels (int64)
+ - Producto.TipoProducto_Baja gama (int64)
+ - Producto.TipoProducto_Estandar (int64)
+ - Producto.TipoProducto_Media gama (int64)
+ - Producto.NivelTecnologia_Tecnologia Media (int64)
+ - Producto.Temporada_Otoño (int64)
+ - Producto.Temporada_Primavera (int64)
+ - Producto.Temporada_Verano (int64)
+
+Missing Values Summary:
+UnidadesFabricadas                           0
+CostoFabricacion                             0
+TiempoProduccionHoras                        0
+NumeroComponentes                            0
+Producto.NombreProducto                      0
+Producto.Marca                               0
+Producto.Categoria_Components                0
+Producto.Categoria_Desconocido               0
+Producto.Subcategoria_Cranksets              0
+Producto.Subcategoria_Derailleurs            0
+Producto.Subcategoria_Desconocido            0
+Producto.Subcategoria_Forks                  0
+Producto.Subcategoria_Handlebars             0
+Producto.Subcategoria_Headsets               0
+Producto.Subcategoria_Mountain Bikes         0
+Producto.Subcategoria_Mountain Frames        0
+Producto.Subcategoria_Road Bikes             0
+Producto.Subcategoria_Road Frames            0
+Producto.Subcategoria_Touring Bikes          0
+Producto.Subcategoria_Touring Frames         0
+Producto.Subcategoria_Wheels                 0
+Producto.TipoProducto_Baja gama              0
+Producto.TipoProducto_Estandar               0
+Producto.TipoProducto_Media gama             0
+Producto.NivelTecnologia_Tecnologia Media    0
+Producto.Temporada_Otoño                     0
+Producto.Temporada_Primavera                 0
+Producto.Temporada_Verano                    0
+
+Descriptive Statistics:
+       UnidadesFabricadas  CostoFabricacion  TiempoProduccionHoras  NumeroComponentes  Producto.NombreProducto  Producto.Marca  Producto.Categoria_Components  Producto.Categoria_Desconocido  Producto.Subcategoria_Cranksets  Producto.Subcategoria_Derailleurs  Producto.Subcategoria_Desconocido  Producto.Subcategoria_Forks  Producto.Subcategoria_Handlebars  Producto.Subcategoria_Headsets  Producto.Subcategoria_Mountain Bikes  Producto.Subcategoria_Mountain Frames  Producto.Subcategoria_Road Bikes  Producto.Subcategoria_Road Frames  Producto.Subcategoria_Touring Bikes  Producto.Subcategoria_Touring Frames  Producto.Subcategoria_Wheels  Producto.TipoProducto_Baja gama  Producto.TipoProducto_Estandar  Producto.TipoProducto_Media gama  Producto.NivelTecnologia_Tecnologia Media  Producto.Temporada_Otoño  Producto.Temporada_Primavera  Producto.Temporada_Verano
+count        5.000000e+04      50000.000000            50000.00000       5.000000e+04             50000.000000    50000.000000                   50000.000000                     50000.00000                     50000.000000                       50000.000000                        50000.00000                 50000.000000                      50000.000000                    50000.000000                           50000.00000                           50000.000000                      50000.000000                       50000.000000                         50000.000000                          50000.000000                  50000.000000                     50000.000000                    50000.000000                      50000.000000                               50000.000000              50000.000000                  50000.000000               50000.000000
+mean         1.591616e-17       3026.441366               15.77194       2.728484e-17                86.898200       17.381680                       0.500540                         0.35136                         0.026960                           0.035240                            0.35136                     0.037760                          0.059540                        0.027360                               0.04388                               0.049100                          0.092260                           0.097720                             0.011960                              0.012480                      0.114180                         0.181640                        0.354500                          0.145260                                   0.165500                  0.262860                      0.268920                   0.209080
+std          1.000010e+00      13488.567904                6.94626       1.000010e+00                71.572433       19.423538                       0.500005                         0.47740                         0.161968                           0.184388                            0.47740                     0.190617                          0.236635                        0.163132                               0.20483                               0.216079                          0.289396                           0.296939                             0.108707                              0.111016                      0.318033                         0.385551                        0.478366                          0.352366                                   0.371635                  0.440191                      0.443403                   0.406656
+min         -2.022856e-01          0.000000                0.00000      -1.088726e+00                 0.000000        0.000000                       0.000000                         0.00000                         0.000000                           0.000000                            0.00000                     0.000000                          0.000000                        0.000000                               0.00000                               0.000000                          0.000000                           0.000000                             0.000000                              0.000000                      0.000000                         0.000000                        0.000000                          0.000000                                   0.000000                  0.000000                      0.000000                   0.000000
+25%         -2.022856e-01          0.000000               10.00000      -8.680715e-01                23.000000        0.000000                       0.000000                         0.00000                         0.000000                           0.000000                            0.00000                     0.000000                          0.000000                        0.000000                               0.00000                               0.000000                          0.000000                           0.000000                             0.000000                              0.000000                      0.000000                         0.000000                        0.000000                          0.000000                                   0.000000                  0.000000                      0.000000                   0.000000
+50%         -1.831976e-01        220.560000               18.00000      -4.267630e-01                72.000000       10.000000                       1.000000                         0.00000                         0.000000                           0.000000                            0.00000                     0.000000                          0.000000                        0.000000                               0.00000                               0.000000                          0.000000                           0.000000                             0.000000                              0.000000                      0.000000                         0.000000                        0.000000                          0.000000                                   0.000000                  0.000000                      0.000000                   0.000000
+75%         -1.450216e-01        815.140000               22.00000       8.971626e-01               143.000000       33.000000                       1.000000                         1.00000                         0.000000                           0.000000                            1.00000                     0.000000                          0.000000                        0.000000                               0.00000                               0.000000                          0.000000                           0.000000                             0.000000                              0.000000                      0.000000                         0.000000                        1.000000                          0.000000                                   0.000000                  1.000000                      1.000000                   0.000000
+max          8.432923e+00     380592.300000               22.00000       1.779780e+00               237.000000       61.000000                       1.000000                         1.00000                         1.000000                           1.000000                            1.00000                     1.000000                          1.000000                        1.000000                               1.00000                               1.000000                          1.000000                           1.000000                             1.000000                              1.000000                      1.000000                         1.000000                        1.000000                          1.000000                                   1.000000                  1.000000                      1.000000                   1.000000
+
+Correlations with Target:
+CostoFabricacion                             1.000000
+UnidadesFabricadas                           0.351082
+NumeroComponentes                            0.200114
+Producto.NivelTecnologia_Tecnologia Media    0.177399
+Producto.Marca                               0.162388
+Producto.Subcategoria_Mountain Bikes         0.130373
+Producto.Subcategoria_Road Bikes             0.098786
+Producto.NombreProducto                      0.062674
+Producto.Subcategoria_Mountain Frames        0.054835
+Producto.Subcategoria_Touring Bikes          0.054205
+Producto.TipoProducto_Media gama             0.044914
+Producto.Subcategoria_Cranksets              0.034872
+Producto.Subcategoria_Touring Frames         0.023109
+Producto.Subcategoria_Road Frames            0.022267
+Producto.Temporada_Otoño                     0.020162
+Producto.Categoria_Components                0.012170
+Producto.Subcategoria_Forks                  0.011337
+Producto.Subcategoria_Derailleurs            0.006468
+Producto.Temporada_Verano                    0.005622
+Producto.TipoProducto_Baja gama             -0.008548
+Producto.Subcategoria_Headsets              -0.011280
+Producto.Temporada_Primavera                -0.014580
+Producto.Subcategoria_Wheels                -0.021717
+TiempoProduccionHoras                       -0.037440
+Producto.Subcategoria_Handlebars            -0.041526
+Producto.TipoProducto_Estandar              -0.131050
+Producto.Subcategoria_Desconocido           -0.140909
+Producto.Categoria_Desconocido              -0.140909

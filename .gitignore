@@ -1,0 +1,57 @@
+# ==============================================================================
+# BIKES Predictive Studio - Root .gitignore
+# ==============================================================================
+
+# Node.js / Frontend dependencies & builds
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Python / Backend caches & environments
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/.pytest_cache/
+backend/.venv/
+backend/venv/
+backend/env/
+.venv/
+venv/
+env/
+ENV/
+
+# Data & Large Datasets
+# Ignore CSV/excel data files as they can be very large, except critical configuration schemas
+**/*.csv
+**/*.xlsx
+**/*.jsonl
+!backend/schema_info.json
+!**/reports/metrics.json
+
+# Machine Learning Models
+# ML models are binary serialized files (.pkl) and should be regenerated via the pipelines
+**/*.pkl
+**/*.h5
+**/*.joblib
+
+# Logs
+**/logs/
+*.log
+**/logs/*.log
+
+# IDE & Editor settings
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db

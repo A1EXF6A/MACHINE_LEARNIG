@@ -1,0 +1,169 @@
+=========================================
+EDA Report for FactInventario
+=========================================
+
+Dataset Shape: (50000, 49)
+
+Columns in dataset:
+ - StockInicial (float64)
+ - Tiempo.Dia (float64)
+ - Tiempo.Semana (float64)
+ - Tiempo.Mes (float64)
+ - Tiempo.Trimestre (float64)
+ - Tiempo.Anio (float64)
+ - Tiempo.EsFinDeSemana (float64)
+ - Producto.NombreProducto (int64)
+ - Producto.Marca (int64)
+ - Sucursal.NombreSucursal (int64)
+ - NecesitaReposicion (int64)
+ - Mes_Sin (float64)
+ - Mes_Cos (float64)
+ - Tiempo.NombreMes_Agosto (int64)
+ - Tiempo.NombreMes_Diciembre (int64)
+ - Tiempo.NombreMes_Enero (int64)
+ - Tiempo.NombreMes_Febrero (int64)
+ - Tiempo.NombreMes_Julio (int64)
+ - Tiempo.NombreMes_Junio (int64)
+ - Tiempo.NombreMes_Marzo (int64)
+ - Tiempo.NombreMes_Mayo (int64)
+ - Tiempo.NombreMes_Noviembre (int64)
+ - Tiempo.NombreMes_Octubre (int64)
+ - Tiempo.NombreMes_Septiembre (int64)
+ - Producto.Categoria_Bikes (int64)
+ - Producto.Categoria_Clothing (int64)
+ - Producto.Categoria_Components (int64)
+ - Producto.Categoria_Desconocido (int64)
+ - Producto.Subcategoria_Desconocido (int64)
+ - Producto.Subcategoria_Forks (int64)
+ - Producto.Subcategoria_Handlebars (int64)
+ - Producto.Subcategoria_Headsets (int64)
+ - Producto.Subcategoria_Helmets (int64)
+ - Producto.Subcategoria_Jerseys (int64)
+ - Producto.Subcategoria_Mountain Bikes (int64)
+ - Producto.Subcategoria_Mountain Frames (int64)
+ - Producto.Subcategoria_Road Bikes (int64)
+ - Producto.Subcategoria_Road Frames (int64)
+ - Producto.Subcategoria_Socks (int64)
+ - Producto.Subcategoria_Wheels (int64)
+ - Producto.TipoProducto_Baja gama (int64)
+ - Producto.TipoProducto_Estandar (int64)
+ - Producto.TipoProducto_Media gama (int64)
+ - Producto.NivelTecnologia_Tecnologia Media (int64)
+ - Producto.Temporada_Otoño (int64)
+ - Producto.Temporada_Primavera (int64)
+ - Producto.Temporada_Verano (int64)
+ - Sucursal.TipoSucursal_Tienda (int64)
+ - Sucursal.TamanoTienda_Logisti (int64)
+
+Missing Values Summary:
+StockInicial                                 0
+Tiempo.Dia                                   0
+Tiempo.Semana                                0
+Tiempo.Mes                                   0
+Tiempo.Trimestre                             0
+Tiempo.Anio                                  0
+Tiempo.EsFinDeSemana                         0
+Producto.NombreProducto                      0
+Producto.Marca                               0
+Sucursal.NombreSucursal                      0
+NecesitaReposicion                           0
+Mes_Sin                                      0
+Mes_Cos                                      0
+Tiempo.NombreMes_Agosto                      0
+Tiempo.NombreMes_Diciembre                   0
+Tiempo.NombreMes_Enero                       0
+Tiempo.NombreMes_Febrero                     0
+Tiempo.NombreMes_Julio                       0
+Tiempo.NombreMes_Junio                       0
+Tiempo.NombreMes_Marzo                       0
+Tiempo.NombreMes_Mayo                        0
+Tiempo.NombreMes_Noviembre                   0
+Tiempo.NombreMes_Octubre                     0
+Tiempo.NombreMes_Septiembre                  0
+Producto.Categoria_Bikes                     0
+Producto.Categoria_Clothing                  0
+Producto.Categoria_Components                0
+Producto.Categoria_Desconocido               0
+Producto.Subcategoria_Desconocido            0
+Producto.Subcategoria_Forks                  0
+Producto.Subcategoria_Handlebars             0
+Producto.Subcategoria_Headsets               0
+Producto.Subcategoria_Helmets                0
+Producto.Subcategoria_Jerseys                0
+Producto.Subcategoria_Mountain Bikes         0
+Producto.Subcategoria_Mountain Frames        0
+Producto.Subcategoria_Road Bikes             0
+Producto.Subcategoria_Road Frames            0
+Producto.Subcategoria_Socks                  0
+Producto.Subcategoria_Wheels                 0
+Producto.TipoProducto_Baja gama              0
+Producto.TipoProducto_Estandar               0
+Producto.TipoProducto_Media gama             0
+Producto.NivelTecnologia_Tecnologia Media    0
+Producto.Temporada_Otoño                     0
+Producto.Temporada_Primavera                 0
+Producto.Temporada_Verano                    0
+Sucursal.TipoSucursal_Tienda                 0
+Sucursal.TamanoTienda_Logisti                0
+
+Descriptive Statistics:
+       StockInicial    Tiempo.Dia  Tiempo.Semana    Tiempo.Mes  Tiempo.Trimestre   Tiempo.Anio  Tiempo.EsFinDeSemana  Producto.NombreProducto  Producto.Marca  Sucursal.NombreSucursal  NecesitaReposicion       Mes_Sin       Mes_Cos  Tiempo.NombreMes_Agosto  Tiempo.NombreMes_Diciembre  Tiempo.NombreMes_Enero  Tiempo.NombreMes_Febrero  Tiempo.NombreMes_Julio  Tiempo.NombreMes_Junio  Tiempo.NombreMes_Marzo  Tiempo.NombreMes_Mayo  Tiempo.NombreMes_Noviembre  Tiempo.NombreMes_Octubre  Tiempo.NombreMes_Septiembre  Producto.Categoria_Bikes  Producto.Categoria_Clothing  Producto.Categoria_Components  Producto.Categoria_Desconocido  Producto.Subcategoria_Desconocido  Producto.Subcategoria_Forks  Producto.Subcategoria_Handlebars  Producto.Subcategoria_Headsets  Producto.Subcategoria_Helmets  Producto.Subcategoria_Jerseys  Producto.Subcategoria_Mountain Bikes  Producto.Subcategoria_Mountain Frames  Producto.Subcategoria_Road Bikes  Producto.Subcategoria_Road Frames  Producto.Subcategoria_Socks  Producto.Subcategoria_Wheels  Producto.TipoProducto_Baja gama  Producto.TipoProducto_Estandar  Producto.TipoProducto_Media gama  Producto.NivelTecnologia_Tecnologia Media  Producto.Temporada_Otoño  Producto.Temporada_Primavera  Producto.Temporada_Verano  Sucursal.TipoSucursal_Tienda  Sucursal.TamanoTienda_Logisti
+count  5.000000e+04  5.000000e+04   5.000000e+04  5.000000e+04      5.000000e+04  5.000000e+04          5.000000e+04              50000.00000    50000.000000             50000.000000        50000.000000  5.000000e+04  5.000000e+04              50000.00000                50000.000000            50000.000000              50000.000000            50000.000000            50000.000000             50000.00000            50000.00000                50000.000000               50000.00000                 50000.000000              50000.000000                 50000.000000                   50000.000000                    50000.000000                       50000.000000                 50000.000000                      50000.000000                    50000.000000                   50000.000000                   50000.000000                          50000.000000                           50000.000000                      50000.000000                       50000.000000                  50000.00000                  50000.000000                      50000.00000                    50000.000000                      50000.000000                               50000.000000              50000.000000                  50000.000000               50000.000000                  50000.000000                   50000.000000
+mean  -1.455192e-16  1.091394e-16  -1.000444e-16  7.048584e-17      9.549694e-17  8.849383e-15          1.205080e-16                143.81002       16.557540                 4.081300            0.009280  2.387424e-17  5.002221e-17                  0.08380                    0.084600                0.096700                  0.055560                0.073880                0.130460                 0.08838                0.09922                    0.077600                   0.08414                     0.054280                  0.312800                     0.030660                       0.575820                        0.056080                           0.056080                     0.001320                          0.005460                        0.001800                       0.024640                       0.021900                              0.112480                               0.413720                          0.200320                           0.151360                      0.00042                      0.002160                          0.04658                        0.110440                          0.312740                                   0.877880                  0.343400                      0.133900                   0.101920                      0.592960                       0.407040
+std    1.000010e+00  1.000010e+00   1.000010e+00  1.000010e+00      1.000010e+00  1.000010e+00          1.000010e+00                 75.05159       10.992699                 2.762601            0.095886  1.000010e+00  1.000010e+00                  0.27709                    0.278288                0.295552                  0.229072                0.261578                0.336812                 0.28385                0.29896                    0.267544                   0.27760                     0.226572                  0.463638                     0.172397                       0.494223                        0.230078                           0.230078                     0.036308                          0.073691                        0.042389                       0.155027                       0.146359                              0.315959                               0.492504                          0.400244                           0.358403                      0.02049                      0.046426                          0.21074                        0.313441                          0.463614                                   0.327428                  0.474848                      0.340548                   0.302546                      0.491287                       0.491287
+min   -1.666747e+00 -2.030049e+00  -1.769874e+00 -1.596799e+00     -1.323999e+00 -1.834384e+00         -5.787975e-01                  0.00000        0.000000                 0.000000            0.000000 -1.521338e+00 -1.281532e+00                  0.00000                    0.000000                0.000000                  0.000000                0.000000                0.000000                 0.00000                0.00000                    0.000000                   0.00000                     0.000000                  0.000000                     0.000000                       0.000000                        0.000000                           0.000000                     0.000000                          0.000000                        0.000000                       0.000000                       0.000000                              0.000000                               0.000000                          0.000000                           0.000000                      0.00000                      0.000000                          0.00000                        0.000000                          0.000000                                   0.000000                  0.000000                      0.000000                   0.000000                      0.000000                       0.000000
+25%   -1.790712e-01 -7.186611e-01  -8.327605e-01 -7.135518e-01     -4.196280e-01 -7.338945e-01         -5.787975e-01                 44.00000        4.000000                 2.000000            0.000000 -7.761779e-01 -1.100314e+00                  0.00000                    0.000000                0.000000                  0.000000                0.000000                0.000000                 0.00000                0.00000                    0.000000                   0.00000                     0.000000                  0.000000                     0.000000                       0.000000                        0.000000                           0.000000                     0.000000                          0.000000                        0.000000                       0.000000                       0.000000                              0.000000                               0.000000                          0.000000                           0.000000                      0.00000                      0.000000                          0.00000                        0.000000                          0.000000                                   1.000000                  0.000000                      0.000000                   0.000000                      0.000000                       0.000000
+50%   -1.046874e-01  6.863972e-01  -2.952041e-02 -1.247204e-01     -4.196280e-01  3.665951e-01         -5.787975e-01                163.00000       18.000000                 5.000000            0.000000 -3.101797e-02  7.109513e-02                  0.00000                    0.000000                0.000000                  0.000000                0.000000                0.000000                 0.00000                0.00000                    0.000000                   0.00000                     0.000000                  0.000000                     0.000000                       1.000000                        0.000000                           0.000000                     0.000000                          0.000000                        0.000000                       0.000000                       0.000000                              0.000000                               0.000000                          0.000000                           0.000000                      0.00000                      0.000000                          0.00000                        0.000000                          0.000000                                   1.000000                  0.000000                      0.000000                   0.000000                      1.000000                       0.000000
+75%    2.548426e-02  6.863972e-01   8.406564e-01  7.585267e-01      4.847426e-01  3.665951e-01          1.727720e+00                206.00000       26.000000                 5.000000            0.000000  7.141420e-01  1.242505e+00                  0.00000                    0.000000                0.000000                  0.000000                0.000000                0.000000                 0.00000                0.00000                    0.000000                   0.00000                     0.000000                  1.000000                     0.000000                       1.000000                        0.000000                           0.000000                     0.000000                          0.000000                        0.000000                       0.000000                       0.000000                              0.000000                               1.000000                          0.000000                           0.000000                      0.00000                      0.000000                          0.00000                        0.000000                          1.000000                                   1.000000                  1.000000                      0.000000                   0.000000                      1.000000                       1.000000
+max    4.432724e+00  7.800678e-01   1.710833e+00  1.641774e+00      1.389113e+00  1.467085e+00          1.727720e+00                294.00000       34.000000                20.000000            1.000000  1.459302e+00  1.423722e+00                  1.00000                    1.000000                1.000000                  1.000000                1.000000                1.000000                 1.00000                1.00000                    1.000000                   1.00000                     1.000000                  1.000000                     1.000000                       1.000000                        1.000000                           1.000000                     1.000000                          1.000000                        1.000000                       1.000000                       1.000000                              1.000000                               1.000000                          1.000000                           1.000000                      1.00000                      1.000000                          1.00000                        1.000000                          1.000000                                   1.000000                  1.000000                      1.000000                   1.000000                      1.000000                       1.000000
+
+Correlations with Target:
+NecesitaReposicion                           1.000000
+Producto.TipoProducto_Baja gama              0.135983
+Producto.Categoria_Bikes                     0.132655
+Sucursal.TamanoTienda_Logisti                0.116813
+Producto.Marca                               0.104785
+Producto.NombreProducto                      0.093291
+Producto.Subcategoria_Mountain Bikes         0.088997
+Producto.Subcategoria_Road Bikes             0.083410
+Producto.Temporada_Verano                    0.063917
+Tiempo.Dia                                   0.043572
+Tiempo.EsFinDeSemana                         0.027213
+Tiempo.NombreMes_Septiembre                  0.022844
+Producto.NivelTecnologia_Tecnologia Media    0.020808
+Producto.Temporada_Primavera                 0.018908
+Tiempo.NombreMes_Julio                       0.015725
+Tiempo.NombreMes_Marzo                       0.015426
+Tiempo.Semana                                0.008145
+Tiempo.NombreMes_Octubre                     0.006732
+Tiempo.Mes                                   0.004387
+Producto.Subcategoria_Jerseys                0.004045
+Tiempo.NombreMes_Junio                       0.004005
+Producto.Categoria_Clothing                  0.003356
+Tiempo.NombreMes_Diciembre                   0.001308
+Tiempo.Trimestre                             0.001265
+Producto.Subcategoria_Socks                 -0.001984
+Tiempo.NombreMes_Mayo                       -0.003515
+Producto.Subcategoria_Forks                 -0.003519
+Producto.Subcategoria_Headsets              -0.004110
+Producto.Subcategoria_Wheels                -0.004503
+Producto.Subcategoria_Helmets               -0.005964
+Producto.Subcategoria_Handlebars            -0.007171
+Mes_Sin                                     -0.007265
+Tiempo.NombreMes_Febrero                    -0.009816
+Mes_Cos                                     -0.011881
+Tiempo.NombreMes_Enero                      -0.011905
+Tiempo.NombreMes_Agosto                     -0.011956
+Producto.TipoProducto_Estandar              -0.018130
+Producto.Temporada_Otoño                    -0.018158
+Tiempo.NombreMes_Noviembre                  -0.019496
+Producto.Subcategoria_Desconocido           -0.023590
+Producto.Categoria_Desconocido              -0.023590
+Producto.TipoProducto_Media gama            -0.026145
+Tiempo.Anio                                 -0.029710
+Producto.Subcategoria_Road Frames           -0.040874
+StockInicial                                -0.058555
+Producto.Subcategoria_Mountain Frames       -0.081302
+Sucursal.NombreSucursal                     -0.087261
+Producto.Categoria_Components               -0.112763
+Sucursal.TipoSucursal_Tienda                -0.116813

@@ -1,0 +1,73 @@
+=========================================
+EDA Report for FactVentasCombo
+=========================================
+
+Dataset Shape: (50000, 17)
+
+Columns in dataset:
+ - CantidadProducto1 (float64)
+ - CantidadProducto2 (float64)
+ - MargenNeto (float64)
+ - Tiempo.Dia (float64)
+ - Tiempo.Semana (float64)
+ - Tiempo.Mes (float64)
+ - Tiempo.Trimestre (float64)
+ - Tiempo.Anio (float64)
+ - Tiempo.EsFinDeSemana (float64)
+ - Mes_Sin (float64)
+ - Mes_Cos (float64)
+ - Tiempo.NombreMes_Diciembre (int64)
+ - Tiempo.NombreMes_Enero (int64)
+ - Tiempo.NombreMes_Febrero (int64)
+ - Tiempo.NombreMes_Julio (int64)
+ - Tiempo.NombreMes_Mayo (int64)
+ - Tiempo.NombreMes_Octubre (int64)
+
+Missing Values Summary:
+CantidadProducto1             0
+CantidadProducto2             0
+MargenNeto                    0
+Tiempo.Dia                    0
+Tiempo.Semana                 0
+Tiempo.Mes                    0
+Tiempo.Trimestre              0
+Tiempo.Anio                   0
+Tiempo.EsFinDeSemana          0
+Mes_Sin                       0
+Mes_Cos                       0
+Tiempo.NombreMes_Diciembre    0
+Tiempo.NombreMes_Enero        0
+Tiempo.NombreMes_Febrero      0
+Tiempo.NombreMes_Julio        0
+Tiempo.NombreMes_Mayo         0
+Tiempo.NombreMes_Octubre      0
+
+Descriptive Statistics:
+       CantidadProducto1  CantidadProducto2    MargenNeto    Tiempo.Dia  Tiempo.Semana    Tiempo.Mes  Tiempo.Trimestre   Tiempo.Anio  Tiempo.EsFinDeSemana       Mes_Sin       Mes_Cos  Tiempo.NombreMes_Diciembre  Tiempo.NombreMes_Enero  Tiempo.NombreMes_Febrero  Tiempo.NombreMes_Julio  Tiempo.NombreMes_Mayo  Tiempo.NombreMes_Octubre
+count       5.000000e+04       5.000000e+04  50000.000000  5.000000e+04   5.000000e+04  5.000000e+04      5.000000e+04  5.000000e+04          5.000000e+04  50000.000000  5.000000e+04                50000.000000            50000.000000              50000.000000            50000.000000           50000.000000               50000.00000
+mean        1.818989e-17      -8.867573e-17    -15.294383  7.275958e-17  -1.818989e-17 -1.818989e-17      2.182787e-16  2.029992e-14         -1.091394e-16      0.000000  2.182787e-16                    0.050540                0.226860                  0.017740                0.111240               0.050260                   0.36050
+std         1.000010e+00       1.000010e+00    348.348484  1.000010e+00   1.000010e+00  1.000010e+00      1.000010e+00  1.000010e+00          1.000010e+00      1.000010  1.000010e+00                    0.219059                0.418806                  0.132006                0.314432               0.218483                   0.48015
+min        -8.798404e-01      -9.159811e-01  -1788.720000 -8.335054e-01  -1.737527e+00 -1.623849e+00     -1.568824e+00 -5.690360e-01         -8.808425e-01     -0.801692 -1.614145e+00                    0.000000                0.000000                  0.000000                0.000000               0.000000                   0.00000
+25%        -8.798404e-01      -9.159811e-01   -183.150000 -8.335054e-01  -3.631830e-01 -5.352377e-01     -7.305888e-01 -5.690360e-01         -8.808425e-01     -0.801692 -1.062422e+00                    0.000000                0.000000                  0.000000                0.000000               0.000000                   0.00000
+50%        -3.536704e-01      -3.769086e-01    -73.680000 -8.335054e-01   4.489295e-01  2.812211e-01      1.076461e-01 -5.690360e-01         -8.808425e-01     -0.801692  4.449155e-01                    0.000000                0.000000                  0.000000                0.000000               0.000000                   0.00000
+75%         1.724996e-01       1.621638e-01      1.530000  1.236911e+00   6.988103e-01  8.255269e-01      9.458811e-01 -5.690360e-01          1.135277e+00      1.416228  9.966392e-01                    0.000000                0.000000                  0.000000                0.000000               0.000000                   1.00000
+max         3.855689e+00       3.935671e+00   2420.490000  1.236911e+00   1.261042e+00  1.369833e+00      9.458811e-01  1.757358e+00          1.135277e+00      2.010519  1.198584e+00                    1.000000                1.000000                  1.000000                1.000000               1.000000                   1.00000
+
+Correlations with Target:
+MargenNeto                    1.000000
+CantidadProducto2             0.144366
+CantidadProducto1             0.072221
+Tiempo.NombreMes_Julio        0.039261
+Tiempo.Anio                   0.013937
+Tiempo.NombreMes_Enero        0.011228
+Tiempo.NombreMes_Febrero      0.009761
+Tiempo.EsFinDeSemana          0.003229
+Tiempo.NombreMes_Octubre     -0.003237
+Mes_Sin                      -0.008764
+Tiempo.Trimestre             -0.012229
+Mes_Cos                      -0.013433
+Tiempo.Mes                   -0.018568
+Tiempo.Semana                -0.022477
+Tiempo.Dia                   -0.030681
+Tiempo.NombreMes_Mayo        -0.036213
+Tiempo.NombreMes_Diciembre   -0.040924
